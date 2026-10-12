@@ -3,7 +3,6 @@
 ## 📌 System Overview
 This repository contains a comprehensive machine learning pipeline designed to classify 9 distinct skin pathologies using the ISIC (International Skin Imaging Collaboration) dataset. More than just a training script, this project documents a rigorous **ablation study** investigating the tension between global/local feature extractors (ViT vs. CNN) and algorithmic techniques for combating severe medical dataset imbalance.
 
-The final deployed model is accessible via an interactive, clinically focused **Streamlit Web Application** hosted on Hugging Face Spaces.
 
 ---
 
