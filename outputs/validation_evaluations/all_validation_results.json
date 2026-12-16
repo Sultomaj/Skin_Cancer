@@ -1,0 +1,827 @@
+{
+    "E1_ResNet50_Standard_CE": {
+        "model_name": "resnet50",
+        "checkpoint_epoch": 5,
+        "checkpoint_macro_f1": 0.6735032836669137,
+        "checkpoint_val_loss": 0.7428593749091739,
+        "accuracy": 0.7559523809523809,
+        "macro_f1": 0.6735032836669137,
+        "class_metrics": {
+            "actinic keratosis": {
+                "precision": 0.41935483870967744,
+                "recall": 0.7647058823529411,
+                "f1_score": 0.5416666666666666,
+                "support": 17
+            },
+            "basal cell carcinoma": {
+                "precision": 0.8253968253968254,
+                "recall": 0.9285714285714286,
+                "f1_score": 0.8739495798319328,
+                "support": 56
+            },
+            "dermatofibroma": {
+                "precision": 0.9090909090909091,
+                "recall": 0.7142857142857143,
+                "f1_score": 0.8,
+                "support": 14
+            },
+            "melanoma": {
+                "precision": 0.7,
+                "recall": 0.8484848484848485,
+                "f1_score": 0.7671232876712328,
+                "support": 66
+            },
+            "nevus": {
+                "precision": 0.8611111111111112,
+                "recall": 0.5740740740740741,
+                "f1_score": 0.6888888888888889,
+                "support": 54
+            },
+            "pigmented benign keratosis": {
+                "precision": 0.8813559322033898,
+                "recall": 0.7536231884057971,
+                "f1_score": 0.8125,
+                "support": 69
+            },
+            "seborrheic keratosis": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "support": 12
+            },
+            "squamous cell carcinoma": {
+                "precision": 0.59375,
+                "recall": 0.7037037037037037,
+                "f1_score": 0.6440677966101694,
+                "support": 27
+            },
+            "vascular lesion": {
+                "precision": 0.875,
+                "recall": 1.0,
+                "f1_score": 0.9333333333333333,
+                "support": 21
+            }
+        },
+        "confusion_matrix": [
+            [
+                13,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                2,
+                0
+            ],
+            [
+                0,
+                52,
+                1,
+                2,
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            [
+                1,
+                0,
+                10,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+            ],
+            [
+                0,
+                2,
+                0,
+                56,
+                3,
+                2,
+                0,
+                1,
+                2
+            ],
+            [
+                13,
+                2,
+                0,
+                4,
+                31,
+                2,
+                0,
+                2,
+                0
+            ],
+            [
+                1,
+                4,
+                0,
+                5,
+                1,
+                52,
+                0,
+                6,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                12,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                3,
+                3,
+                0,
+                0,
+                0,
+                2,
+                0,
+                19,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                21
+            ]
+        ]
+    },
+    "E2_ResNet50_Weighted_CE": {
+        "model_name": "resnet50",
+        "checkpoint_epoch": 9,
+        "checkpoint_macro_f1": 0.6481156408526135,
+        "checkpoint_val_loss": 1.0397247622410457,
+        "accuracy": 0.6875,
+        "macro_f1": 0.6481156408526135,
+        "class_metrics": {
+            "actinic keratosis": {
+                "precision": 0.4,
+                "recall": 0.9411764705882353,
+                "f1_score": 0.5614035087719298,
+                "support": 17
+            },
+            "basal cell carcinoma": {
+                "precision": 0.9444444444444444,
+                "recall": 0.9107142857142857,
+                "f1_score": 0.9272727272727272,
+                "support": 56
+            },
+            "dermatofibroma": {
+                "precision": 0.7692307692307693,
+                "recall": 0.7142857142857143,
+                "f1_score": 0.7407407407407407,
+                "support": 14
+            },
+            "melanoma": {
+                "precision": 0.6595744680851063,
+                "recall": 0.4696969696969697,
+                "f1_score": 0.5486725663716814,
+                "support": 66
+            },
+            "nevus": {
+                "precision": 0.8157894736842105,
+                "recall": 0.5740740740740741,
+                "f1_score": 0.6739130434782609,
+                "support": 54
+            },
+            "pigmented benign keratosis": {
+                "precision": 0.7605633802816901,
+                "recall": 0.782608695652174,
+                "f1_score": 0.7714285714285715,
+                "support": 69
+            },
+            "seborrheic keratosis": {
+                "precision": 0.04,
+                "recall": 0.08333333333333333,
+                "f1_score": 0.05405405405405406,
+                "support": 12
+            },
+            "squamous cell carcinoma": {
+                "precision": 0.7083333333333334,
+                "recall": 0.6296296296296297,
+                "f1_score": 0.6666666666666666,
+                "support": 27
+            },
+            "vascular lesion": {
+                "precision": 0.8333333333333334,
+                "recall": 0.9523809523809523,
+                "f1_score": 0.8888888888888888,
+                "support": 21
+            }
+        },
+        "confusion_matrix": [
+            [
+                16,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                51,
+                0,
+                0,
+                0,
+                2,
+                0,
+                2,
+                1
+            ],
+            [
+                0,
+                0,
+                10,
+                0,
+                0,
+                2,
+                0,
+                1,
+                1
+            ],
+            [
+                1,
+                1,
+                0,
+                31,
+                5,
+                2,
+                23,
+                1,
+                2
+            ],
+            [
+                17,
+                0,
+                0,
+                3,
+                31,
+                3,
+                0,
+                0,
+                0
+            ],
+            [
+                2,
+                2,
+                3,
+                3,
+                2,
+                54,
+                0,
+                3,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                10,
+                0,
+                1,
+                1,
+                0,
+                0
+            ],
+            [
+                4,
+                0,
+                0,
+                0,
+                0,
+                6,
+                0,
+                17,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                20
+            ]
+        ]
+    },
+    "E3_ResNet50_Weighted_Sampler": {
+        "model_name": "resnet50",
+        "checkpoint_epoch": 11,
+        "checkpoint_macro_f1": 0.6644727532538514,
+        "checkpoint_val_loss": 0.9814786712328593,
+        "accuracy": 0.7083333333333334,
+        "macro_f1": 0.6644727532538514,
+        "class_metrics": {
+            "actinic keratosis": {
+                "precision": 0.3488372093023256,
+                "recall": 0.8823529411764706,
+                "f1_score": 0.5,
+                "support": 17
+            },
+            "basal cell carcinoma": {
+                "precision": 0.8813559322033898,
+                "recall": 0.9285714285714286,
+                "f1_score": 0.9043478260869565,
+                "support": 56
+            },
+            "dermatofibroma": {
+                "precision": 1.0,
+                "recall": 0.6428571428571429,
+                "f1_score": 0.782608695652174,
+                "support": 14
+            },
+            "melanoma": {
+                "precision": 0.6730769230769231,
+                "recall": 0.5303030303030303,
+                "f1_score": 0.5932203389830508,
+                "support": 66
+            },
+            "nevus": {
+                "precision": 0.7631578947368421,
+                "recall": 0.5370370370370371,
+                "f1_score": 0.6304347826086957,
+                "support": 54
+            },
+            "pigmented benign keratosis": {
+                "precision": 0.8529411764705882,
+                "recall": 0.8405797101449275,
+                "f1_score": 0.8467153284671532,
+                "support": 69
+            },
+            "seborrheic keratosis": {
+                "precision": 0.05,
+                "recall": 0.08333333333333333,
+                "f1_score": 0.0625,
+                "support": 12
+            },
+            "squamous cell carcinoma": {
+                "precision": 0.75,
+                "recall": 0.6666666666666666,
+                "f1_score": 0.7058823529411765,
+                "support": 27
+            },
+            "vascular lesion": {
+                "precision": 0.9130434782608695,
+                "recall": 1.0,
+                "f1_score": 0.9545454545454546,
+                "support": 21
+            }
+        },
+        "confusion_matrix": [
+            [
+                15,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                52,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1,
+                0
+            ],
+            [
+                1,
+                1,
+                9,
+                0,
+                0,
+                2,
+                0,
+                1,
+                0
+            ],
+            [
+                2,
+                3,
+                0,
+                35,
+                5,
+                2,
+                18,
+                0,
+                1
+            ],
+            [
+                17,
+                0,
+                0,
+                3,
+                29,
+                4,
+                0,
+                0,
+                1
+            ],
+            [
+                2,
+                1,
+                0,
+                1,
+                2,
+                58,
+                1,
+                4,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                11,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                6,
+                2,
+                0,
+                0,
+                0,
+                1,
+                0,
+                18,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                21
+            ]
+        ]
+    },
+    "E4_ResNet50_Focal_Loss": {
+        "model_name": "resnet50",
+        "checkpoint_epoch": 2,
+        "checkpoint_macro_f1": 0.6427313706896398,
+        "checkpoint_val_loss": 0.49719660480817157,
+        "accuracy": 0.7232142857142857,
+        "macro_f1": 0.6427313706896398,
+        "class_metrics": {
+            "actinic keratosis": {
+                "precision": 0.5263157894736842,
+                "recall": 0.5882352941176471,
+                "f1_score": 0.5555555555555556,
+                "support": 17
+            },
+            "basal cell carcinoma": {
+                "precision": 0.7868852459016393,
+                "recall": 0.8571428571428571,
+                "f1_score": 0.8205128205128205,
+                "support": 56
+            },
+            "dermatofibroma": {
+                "precision": 0.8181818181818182,
+                "recall": 0.6428571428571429,
+                "f1_score": 0.72,
+                "support": 14
+            },
+            "melanoma": {
+                "precision": 0.7164179104477612,
+                "recall": 0.7272727272727273,
+                "f1_score": 0.7218045112781954,
+                "support": 66
+            },
+            "nevus": {
+                "precision": 0.6938775510204082,
+                "recall": 0.6296296296296297,
+                "f1_score": 0.6601941747572816,
+                "support": 54
+            },
+            "pigmented benign keratosis": {
+                "precision": 0.8,
+                "recall": 0.8115942028985508,
+                "f1_score": 0.8057553956834532,
+                "support": 69
+            },
+            "seborrheic keratosis": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "support": 12
+            },
+            "squamous cell carcinoma": {
+                "precision": 0.5862068965517241,
+                "recall": 0.6296296296296297,
+                "f1_score": 0.6071428571428571,
+                "support": 27
+            },
+            "vascular lesion": {
+                "precision": 0.8076923076923077,
+                "recall": 1.0,
+                "f1_score": 0.8936170212765957,
+                "support": 21
+            }
+        },
+        "confusion_matrix": [
+            [
+                10,
+                0,
+                0,
+                0,
+                2,
+                2,
+                0,
+                3,
+                0
+            ],
+            [
+                0,
+                48,
+                0,
+                0,
+                3,
+                1,
+                0,
+                2,
+                2
+            ],
+            [
+                0,
+                2,
+                9,
+                0,
+                0,
+                2,
+                0,
+                1,
+                0
+            ],
+            [
+                1,
+                2,
+                0,
+                48,
+                8,
+                1,
+                4,
+                0,
+                2
+            ],
+            [
+                5,
+                1,
+                0,
+                3,
+                34,
+                6,
+                0,
+                5,
+                0
+            ],
+            [
+                0,
+                5,
+                1,
+                3,
+                2,
+                56,
+                0,
+                1,
+                1
+            ],
+            [
+                0,
+                0,
+                0,
+                12,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                3,
+                3,
+                1,
+                1,
+                0,
+                2,
+                0,
+                17,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                21
+            ]
+        ]
+    },
+    "E5_ViT_B16_Standard_CE": {
+        "model_name": "vit_b_16",
+        "checkpoint_epoch": 11,
+        "checkpoint_macro_f1": 0.6757399940486448,
+        "checkpoint_val_loss": 0.8666469490244275,
+        "accuracy": 0.7470238095238095,
+        "macro_f1": 0.6757399940486448,
+        "class_metrics": {
+            "actinic keratosis": {
+                "precision": 0.3783783783783784,
+                "recall": 0.8235294117647058,
+                "f1_score": 0.5185185185185185,
+                "support": 17
+            },
+            "basal cell carcinoma": {
+                "precision": 0.8666666666666667,
+                "recall": 0.9285714285714286,
+                "f1_score": 0.896551724137931,
+                "support": 56
+            },
+            "dermatofibroma": {
+                "precision": 1.0,
+                "recall": 0.7142857142857143,
+                "f1_score": 0.8333333333333334,
+                "support": 14
+            },
+            "melanoma": {
+                "precision": 0.7142857142857143,
+                "recall": 0.7575757575757576,
+                "f1_score": 0.7352941176470589,
+                "support": 66
+            },
+            "nevus": {
+                "precision": 0.8205128205128205,
+                "recall": 0.5925925925925926,
+                "f1_score": 0.6881720430107527,
+                "support": 54
+            },
+            "pigmented benign keratosis": {
+                "precision": 0.9016393442622951,
+                "recall": 0.7971014492753623,
+                "f1_score": 0.8461538461538461,
+                "support": 69
+            },
+            "seborrheic keratosis": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "support": 12
+            },
+            "squamous cell carcinoma": {
+                "precision": 0.6428571428571429,
+                "recall": 0.6666666666666666,
+                "f1_score": 0.6545454545454545,
+                "support": 27
+            },
+            "vascular lesion": {
+                "precision": 0.8695652173913043,
+                "recall": 0.9523809523809523,
+                "f1_score": 0.9090909090909091,
+                "support": 21
+            }
+        },
+        "confusion_matrix": [
+            [
+                14,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                52,
+                0,
+                0,
+                0,
+                1,
+                0,
+                3,
+                0
+            ],
+            [
+                0,
+                1,
+                10,
+                0,
+                0,
+                0,
+                0,
+                2,
+                1
+            ],
+            [
+                0,
+                1,
+                0,
+                50,
+                5,
+                1,
+                8,
+                0,
+                1
+            ],
+            [
+                18,
+                0,
+                0,
+                3,
+                32,
+                1,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                4,
+                0,
+                3,
+                1,
+                55,
+                0,
+                5,
+                1
+            ],
+            [
+                0,
+                0,
+                0,
+                12,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                5,
+                1,
+                0,
+                1,
+                0,
+                2,
+                0,
+                18,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                20
+            ]
+        ]
+    }
+}

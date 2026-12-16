@@ -1,0 +1,10 @@
+,actinic keratosis,basal cell carcinoma,dermatofibroma,melanoma,nevus,pigmented benign keratosis,seborrheic keratosis,squamous cell carcinoma,vascular lesion
+actinic keratosis,16,0,0,0,0,0,1,0,0
+basal cell carcinoma,0,51,0,0,0,2,0,2,1
+dermatofibroma,0,0,10,0,0,2,0,1,1
+melanoma,1,1,0,31,5,2,23,1,2
+nevus,17,0,0,3,31,3,0,0,0
+pigmented benign keratosis,2,2,3,3,2,54,0,3,0
+seborrheic keratosis,0,0,0,10,0,1,1,0,0
+squamous cell carcinoma,4,0,0,0,0,6,0,17,0
+vascular lesion,0,0,0,0,0,1,0,0,20

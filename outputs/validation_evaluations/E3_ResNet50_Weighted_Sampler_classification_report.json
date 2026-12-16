@@ -1,0 +1,69 @@
+{
+    "actinic keratosis": {
+        "precision": 0.3488372093023256,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.5,
+        "support": 17.0
+    },
+    "basal cell carcinoma": {
+        "precision": 0.8813559322033898,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9043478260869565,
+        "support": 56.0
+    },
+    "dermatofibroma": {
+        "precision": 1.0,
+        "recall": 0.6428571428571429,
+        "f1-score": 0.782608695652174,
+        "support": 14.0
+    },
+    "melanoma": {
+        "precision": 0.6730769230769231,
+        "recall": 0.5303030303030303,
+        "f1-score": 0.5932203389830508,
+        "support": 66.0
+    },
+    "nevus": {
+        "precision": 0.7631578947368421,
+        "recall": 0.5370370370370371,
+        "f1-score": 0.6304347826086957,
+        "support": 54.0
+    },
+    "pigmented benign keratosis": {
+        "precision": 0.8529411764705882,
+        "recall": 0.8405797101449275,
+        "f1-score": 0.8467153284671532,
+        "support": 69.0
+    },
+    "seborrheic keratosis": {
+        "precision": 0.05,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.0625,
+        "support": 12.0
+    },
+    "squamous cell carcinoma": {
+        "precision": 0.75,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7058823529411765,
+        "support": 27.0
+    },
+    "vascular lesion": {
+        "precision": 0.9130434782608695,
+        "recall": 1.0,
+        "f1-score": 0.9545454545454546,
+        "support": 21.0
+    },
+    "accuracy": 0.7083333333333334,
+    "macro avg": {
+        "precision": 0.6924902904501042,
+        "recall": 0.6790779211211153,
+        "f1-score": 0.6644727532538514,
+        "support": 336.0
+    },
+    "weighted avg": {
+        "precision": 0.7553470899415018,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.7189692153953893,
+        "support": 336.0
+    }
+}
