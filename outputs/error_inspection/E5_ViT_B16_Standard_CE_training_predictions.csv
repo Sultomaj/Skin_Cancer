@@ -1,0 +1,66 @@
+filepath,true_class,predicted_class,confidence,correct
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011099.jpg,seborrheic keratosis,melanoma,0.7218,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011094.jpg,seborrheic keratosis,melanoma,0.6083,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011169.jpg,seborrheic keratosis,melanoma,0.6261,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011040.jpg,seborrheic keratosis,seborrheic keratosis,0.5103,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010978.jpg,seborrheic keratosis,melanoma,0.705,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010860.jpg,seborrheic keratosis,seborrheic keratosis,0.5093,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011077.jpg,seborrheic keratosis,melanoma,0.6668,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010852.jpg,seborrheic keratosis,seborrheic keratosis,0.5067,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011013.jpg,seborrheic keratosis,seborrheic keratosis,0.9521,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010965.jpg,seborrheic keratosis,seborrheic keratosis,0.5955,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010977.jpg,seborrheic keratosis,melanoma,0.518,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010990.jpg,seborrheic keratosis,seborrheic keratosis,0.5724,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011185.jpg,seborrheic keratosis,seborrheic keratosis,0.711,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011151.jpg,seborrheic keratosis,seborrheic keratosis,0.5014,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010909.jpg,seborrheic keratosis,seborrheic keratosis,0.6658,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011057.jpg,seborrheic keratosis,melanoma,0.5935,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011130.jpg,seborrheic keratosis,melanoma,0.7253,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011045.jpg,seborrheic keratosis,melanoma,0.5806,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011136.jpg,seborrheic keratosis,melanoma,0.5814,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011042.jpg,seborrheic keratosis,melanoma,0.5636,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011161.jpg,seborrheic keratosis,melanoma,0.5187,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011193.jpg,seborrheic keratosis,melanoma,0.5737,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010898.jpg,seborrheic keratosis,melanoma,0.6476,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010942.jpg,seborrheic keratosis,seborrheic keratosis,0.72,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010883.jpg,seborrheic keratosis,melanoma,0.5025,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011135.jpg,seborrheic keratosis,melanoma,0.5908,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011163.jpg,seborrheic keratosis,melanoma,0.5461,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011039.jpg,seborrheic keratosis,melanoma,0.5962,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010863.jpg,seborrheic keratosis,seborrheic keratosis,0.587,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011125.jpg,seborrheic keratosis,seborrheic keratosis,0.5861,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010878.jpg,seborrheic keratosis,melanoma,0.6712,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011118.jpg,seborrheic keratosis,seborrheic keratosis,0.7931,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010982.jpg,seborrheic keratosis,melanoma,0.7227,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011137.jpg,seborrheic keratosis,seborrheic keratosis,0.6862,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011128.jpg,seborrheic keratosis,melanoma,0.6999,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010862.jpg,seborrheic keratosis,melanoma,0.6474,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011007.jpg,seborrheic keratosis,seborrheic keratosis,0.6037,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010810.jpg,seborrheic keratosis,seborrheic keratosis,0.8127,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011030.jpg,seborrheic keratosis,melanoma,0.8066,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011158.jpg,seborrheic keratosis,melanoma,0.6739,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011138.jpg,seborrheic keratosis,seborrheic keratosis,0.7198,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011032.jpg,seborrheic keratosis,seborrheic keratosis,0.8465,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010900.jpg,seborrheic keratosis,melanoma,0.7161,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011140.jpg,seborrheic keratosis,melanoma,0.5001,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011174.jpg,seborrheic keratosis,melanoma,0.5365,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010834.jpg,seborrheic keratosis,melanoma,0.587,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011139.jpg,seborrheic keratosis,melanoma,0.5438,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010890.jpg,seborrheic keratosis,seborrheic keratosis,0.6363,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010993.jpg,seborrheic keratosis,seborrheic keratosis,0.5195,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010979.jpg,seborrheic keratosis,seborrheic keratosis,0.5971,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011095.jpg,seborrheic keratosis,melanoma,0.6679,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010925.jpg,seborrheic keratosis,melanoma,0.5571,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011166.jpg,seborrheic keratosis,melanoma,0.5667,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010876.jpg,seborrheic keratosis,seborrheic keratosis,0.6153,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010971.jpg,seborrheic keratosis,melanoma,0.611,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011176.jpg,seborrheic keratosis,seborrheic keratosis,0.778,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011181.jpg,seborrheic keratosis,melanoma,0.5777,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010934.jpg,seborrheic keratosis,melanoma,0.5687,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011178.jpg,seborrheic keratosis,melanoma,0.5739,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011043.jpg,seborrheic keratosis,melanoma,0.5482,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011012.jpg,seborrheic keratosis,melanoma,0.7125,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010812.jpg,seborrheic keratosis,seborrheic keratosis,0.8402,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010872.jpg,seborrheic keratosis,seborrheic keratosis,0.6383,True
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0010912.jpg,seborrheic keratosis,melanoma,0.6572,False
+Skin cancer ISIC The International Skin Imaging Collaboration/Train/seborrheic keratosis/ISIC_0011132.jpg,seborrheic keratosis,seborrheic keratosis,0.6213,True
